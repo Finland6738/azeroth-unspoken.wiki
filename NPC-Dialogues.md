@@ -102,14 +102,10 @@ Nothing else changes, in the game or in the addon. If the Memory or Relationship
 - A separate dialogue window with the NPC's name, the label **addon ambient dialogue**, the NPC's line and your answers.
 - Nothing in chat.
 
-![Illustrative mockup: the NPC dialogue offered](https://raw.githubusercontent.com/wiki/Finland6738/azeroth-unspoken/images/dialogue-offered.png)
+![Illustrative mockup: the NPC dialogue, offered and with its answers](https://raw.githubusercontent.com/wiki/Finland6738/azeroth-unspoken/images/au-dialogue-nebula-en.webp)
 
-*Illustrative mockup, not an in-game screenshot: the dialogue offered when you talk to an innkeeper.*
+*Illustrative mockup, not an in-game screenshot: at the top, the dialogue offered when you talk to an innkeeper; below, a line and its answers, chosen with a click or with the keys you bind to them.*
 
-![Illustrative mockup: an NPC dialogue with its answers](https://raw.githubusercontent.com/wiki/Finland6738/azeroth-unspoken/images/dialogue-line.png)
-
-*Illustrative mockup, not an in-game screenshot: a line and its answers, chosen with a click or the keys 1 to 5.*
-
-![Illustrative mockup: the last line of an NPC dialogue](https://raw.githubusercontent.com/wiki/Finland6738/azeroth-unspoken/images/dialogue-last.png)
+![Illustrative mockup: the last line of an NPC dialogue](https://raw.githubusercontent.com/wiki/Finland6738/azeroth-unspoken/images/au-dialogue-last-nebula-en.webp)
 
 *Illustrative mockup, not an in-game screenshot: the last line of the dialogue, with Close.*

@@ -14,9 +14,8 @@ Azeroth Unspoken is a quiet narrator that walks beside your character. It notice
 
 ![Illustrative mockup: an animated tour of the windows of Azeroth Unspoken](https://raw.githubusercontent.com/wiki/Finland6738/azeroth-unspoken/images/interface-tour.gif)
 
-*Illustrative mockup built from the addon code, not an in-game screenshot; it still shows the journal, Relationships,
-the soul and the settings as separate windows, before they became one (it is redrawn in step UI-AC5). Every window, one
-by one, in the [[Interface Tour|Interface-Tour]].*
+*Illustrative mockup drawn from the addon's own code, not an in-game screenshot. Every window, one by one, in the
+[[Interface Tour|Interface-Tour]].*
 
 ## What it does
 

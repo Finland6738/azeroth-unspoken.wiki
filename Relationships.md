@@ -482,35 +482,35 @@ See [[Privacy and Data|Privacy-and-Data]].
 - After a fight you started: a grudge, a betrayal seen, guest-right broken; and a welcome when you come home after a long journey.
 - A thought when you call or dismiss your pet, when its mood changes and when your bond grows; grief when it falls, when an NPC you were close to lies dead, or when a companion of the road dies beside you; and now and then a letter from an old friend at login.
 
-![Illustrative mockup: Relationships, the list](https://raw.githubusercontent.com/wiki/Finland6738/azeroth-unspoken/images/relations-list.png)
+![Illustrative mockup: Relationships, the list](https://raw.githubusercontent.com/wiki/Finland6738/azeroth-unspoken/images/au-relationships-nebula-en.webp)
 
-*Illustrative mockup, not an in-game screenshot: the list of NPCs and players, from close friends to a Hated foe. The pictures on this page still show the windows as they were before they became one window (they are redrawn in step UI-AC5).*
+*Illustrative mockup, not an in-game screenshot: the list of NPCs and players, from close friends to a Hated foe.*
 
-![Illustrative mockup: the detail of an NPC](https://raw.githubusercontent.com/wiki/Finland6738/azeroth-unspoken/images/relations-detail-npc.png)
+![Illustrative mockup: the detail of an NPC](https://raw.githubusercontent.com/wiki/Finland6738/azeroth-unspoken/images/au-relationship-npc-accord-en.webp)
 
-*Illustrative mockup, not an in-game screenshot: an NPC's detail with what the addon knows: level, temperament, first meeting, nickname, a favor, the town and your title there.*
+*Illustrative mockup, not an in-game screenshot: an NPC's panel, scrolled to what the addon knows: the level of the bond, the temperament and the first meeting.*
 
-![Illustrative mockup: the detail of a hated NPC](https://raw.githubusercontent.com/wiki/Finland6738/azeroth-unspoken/images/relations-detail-foe.png)
+![Illustrative mockup: the detail of an enemy NPC](https://raw.githubusercontent.com/wiki/Finland6738/azeroth-unspoken/images/au-relationship-foe-nebula-en.webp)
 
-*Illustrative mockup, not an in-game screenshot: a Hated NPC: a grudge for ever, the mark of a broken oath, a title the town withholds.*
+*Illustrative mockup, not an in-game screenshot: an NPC who counts you as an enemy, with what you chose about them.*
 
-![Illustrative mockup: the detail of a player](https://raw.githubusercontent.com/wiki/Finland6738/azeroth-unspoken/images/relations-detail-player.png)
+![Illustrative mockup: the detail of a player](https://raw.githubusercontent.com/wiki/Finland6738/azeroth-unspoken/images/au-relationship-person-nebula-en.webp)
 
-*Illustrative mockup, not an in-game screenshot: a player's detail: what you chose on the left and above, what the addon observed below.*
+*Illustrative mockup, not an in-game screenshot: a player's panel: what you chose above; what the addon observed is further down.*
 
-![Illustrative mockup: the People met page](https://raw.githubusercontent.com/wiki/Finland6738/azeroth-unspoken/images/relations-people.png)
+![Illustrative mockup: the People met page](https://raw.githubusercontent.com/wiki/Finland6738/azeroth-unspoken/images/au-relationship-people-accord-en.webp)
 
-*Illustrative mockup, not an in-game screenshot: People met: two questions about a person's identity, then three suggestions.*
+*Illustrative mockup, not an in-game screenshot: People met: a box to add a player, and three suggestions, each to add or dismiss.*
 
-![Illustrative mockup: the options of relationships](https://raw.githubusercontent.com/wiki/Finland6738/azeroth-unspoken/images/relations-options.png)
+![Illustrative mockup: the options of relationships](https://raw.githubusercontent.com/wiki/Finland6738/azeroth-unspoken/images/au-relationship-options-nebula-en.webp)
 
 *Illustrative mockup, not an in-game screenshot: the options, each on or off with a click.*
 
-![Illustrative mockup: the confirmation for sharing the list](https://raw.githubusercontent.com/wiki/Finland6738/azeroth-unspoken/images/consent-shared-list.png)
+![Illustrative mockup: the confirmation for sharing the list](https://raw.githubusercontent.com/wiki/Finland6738/azeroth-unspoken/images/au-consent-share-nebula-en.webp)
 
 *Illustrative mockup, not an in-game screenshot: sharing the list with the account asks a second time, with the whole warning.*
 
-![Illustrative mockup: three private notices](https://raw.githubusercontent.com/wiki/Finland6738/azeroth-unspoken/images/narrator-notices.png)
+![Illustrative mockup: three private notices](https://raw.githubusercontent.com/wiki/Finland6738/azeroth-unspoken/images/au-narrator-notices-nebula-en.webp)
 
 *Illustrative mockup, not an in-game screenshot: a bond reaching a new level, a letter waiting in the journal, a song in the songbook; in game they come one at a time.*
 

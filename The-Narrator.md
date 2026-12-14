@@ -129,29 +129,29 @@ They are in **Settings > Narrator**, with the [[intensity|Intensity-and-Depth]],
 - While a proposal waits, it stays in the box: other lines (a thought, a story notice) go to the history at once, the label says how many (for example *+1 in history*), and they come to the box after you send or discard the proposal, or when it expires. A line kept waiting more than two minutes stays only in the history.
 - Now and then a discreet notice, for example when a [[personal story|Story-Arcs]] can begin. It stays as long as any other line and is kept in the history.
 
-![Illustrative mockup: the narrator box in its four voices](https://raw.githubusercontent.com/wiki/Finland6738/azeroth-unspoken/images/narrator-voices.png)
+![Illustrative mockup: the narrator box in its four voices](https://raw.githubusercontent.com/wiki/Finland6738/azeroth-unspoken/images/au-narrator-voices-nebula-en.webp)
 
 *Illustrative mockup, not an in-game screenshot: the four voices, each with its colour bar and tint.*
 
-![Illustrative mockup: a long private reading appearing line by line](https://raw.githubusercontent.com/wiki/Finland6738/azeroth-unspoken/images/narrator-reading.png)
+![Illustrative mockup: a long private reading appearing line by line](https://raw.githubusercontent.com/wiki/Finland6738/azeroth-unspoken/images/au-narrator-reading-nebula-en.webp)
 
 *Illustrative mockup, not an in-game screenshot: a verse appears one line at a time; the box is as tall as the whole text from the start.*
 
-![Illustrative mockup: the history above the narrator box](https://raw.githubusercontent.com/wiki/Finland6738/azeroth-unspoken/images/narrator-history.png)
+![Illustrative mockup: the history above the narrator box](https://raw.githubusercontent.com/wiki/Finland6738/azeroth-unspoken/images/au-narrator-history-nebula-en.webp)
 
 *Illustrative mockup, not an in-game screenshot: the history of recent lines; a verse keeps its line breaks, the later lines indented.*
 
-![Illustrative mockup: three private notices](https://raw.githubusercontent.com/wiki/Finland6738/azeroth-unspoken/images/narrator-notices.png)
+![Illustrative mockup: three private notices](https://raw.githubusercontent.com/wiki/Finland6738/azeroth-unspoken/images/au-narrator-notices-nebula-en.webp)
 
 *Illustrative mockup, not an in-game screenshot: a bond reaching a new level, a letter waiting in the journal, a song in the songbook; in game they come one at a time.*
 
-![Illustrative mockup: the narrator paused](https://raw.githubusercontent.com/wiki/Finland6738/azeroth-unspoken/images/narrator-paused.png)
+![Illustrative mockup: the narrator paused](https://raw.githubusercontent.com/wiki/Finland6738/azeroth-unspoken/images/au-narrator-paused-aurora-en.webp)
 
-*Illustrative mockup, not an in-game screenshot: paused: a triangle instead of the two bars, a line in the chat, and the dimmed speak button with its badge.*
+*Illustrative mockup, not an in-game screenshot: paused: the box says so, a triangle takes the place of the two bars, and the speak button wears the *Paused* badge.*
 
-![Illustrative mockup: the narrator box in its default place](https://raw.githubusercontent.com/wiki/Finland6738/azeroth-unspoken/images/narrator-in-context.png)
+![Illustrative mockup: the narrator box in its default place](https://raw.githubusercontent.com/wiki/Finland6738/azeroth-unspoken/images/au-narrator-context-accord-en.webp)
 
-*Illustrative mockup, not an in-game screenshot: where the box sits by default on a 1366 x 768 screen; the dashed boxes stand for the game's own interface.*
+*Illustrative mockup, not an in-game screenshot: where the box sits by default, with the speak button beside it, on an empty screen.*
 
 ## What it reacts to
 

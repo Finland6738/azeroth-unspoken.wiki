@@ -89,15 +89,15 @@ Stories are private. Their lines stay in the narrator box and never go to chat, 
 - Story lines in the narrator box at the key moments.
 - In the journal, the Stories page, and a permanent memory when a story ends.
 
-![Illustrative mockup: the journal, Stories tab with the nemeses](https://raw.githubusercontent.com/wiki/Finland6738/azeroth-unspoken/images/journal-stories.png)
+![Illustrative mockup: the journal, Stories tab with the nemeses](https://raw.githubusercontent.com/wiki/Finland6738/azeroth-unspoken/images/au-journal-stories-nebula-en.webp)
 
-*Illustrative mockup, not an in-game screenshot: a story under way, the stories of two nemeses, a story that can begin. The pictures on this page still show the windows as they were before they became one window (they are redrawn in step UI-AC5).*
+*Illustrative mockup, not an in-game screenshot: a story under way, the stories of two nemeses, a story that can begin.*
 
-![Illustrative mockup: a story waiting for a choice](https://raw.githubusercontent.com/wiki/Finland6738/azeroth-unspoken/images/journal-story-detail.png)
+![Illustrative mockup: a story waiting for a choice](https://raw.githubusercontent.com/wiki/Finland6738/azeroth-unspoken/images/au-journal-story-nebula-en.webp)
 
 *Illustrative mockup, not an in-game screenshot: a story waiting for your choice, with its three answers.*
 
-![Illustrative mockup: a nemesis story in the journal](https://raw.githubusercontent.com/wiki/Finland6738/azeroth-unspoken/images/journal-nemesis.png)
+![Illustrative mockup: a nemesis story in the journal](https://raw.githubusercontent.com/wiki/Finland6738/azeroth-unspoken/images/au-journal-nemesis-nebula-en.webp)
 
 *Illustrative mockup, not an in-game screenshot: the page of a nemesis story (the foe is invented).*
 

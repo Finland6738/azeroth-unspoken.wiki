@@ -50,19 +50,19 @@ The previous language stays in memory until you reload the interface, because th
 
 If you switch back to a language you used earlier in the same session, its interface and general lines are there at once, but the lines of the places come back only after a reload.
 
-![Illustrative mockup: the first-run guide in Italian](https://raw.githubusercontent.com/wiki/Finland6738/azeroth-unspoken/images/wizard-1-it.png)
+![Illustrative mockup: the first-run guide in Italian](https://raw.githubusercontent.com/wiki/Finland6738/azeroth-unspoken/images/au-wizard-language-aurora-it.webp)
 
 *Illustrative mockup, not an in-game screenshot: the guide in Italian.*
 
-![Illustrative mockup: the narrator box in Italian](https://raw.githubusercontent.com/wiki/Finland6738/azeroth-unspoken/images/narrator-it.png)
+![Illustrative mockup: the narrator box in Italian](https://raw.githubusercontent.com/wiki/Finland6738/azeroth-unspoken/images/au-proposal-nebula-it.webp)
 
 *Illustrative mockup, not an in-game screenshot: a proposal in Italian.*
 
-![Illustrative mockup: a long reading in Italian](https://raw.githubusercontent.com/wiki/Finland6738/azeroth-unspoken/images/narrator-reading-it.png)
+![Illustrative mockup: a long reading in Italian](https://raw.githubusercontent.com/wiki/Finland6738/azeroth-unspoken/images/au-narrator-reading-nebula-it.webp)
 
 *Illustrative mockup, not an in-game screenshot: an inscription read in Italian.*
 
-![Illustrative mockup: the reload dialog at the end of the guide](https://raw.githubusercontent.com/wiki/Finland6738/azeroth-unspoken/images/consent-reload.png)
+![Illustrative mockup: the reload dialog at the end of the guide](https://raw.githubusercontent.com/wiki/Finland6738/azeroth-unspoken/images/au-language-reload-nebula-en.webp)
 
 *Illustrative mockup, not an in-game screenshot: at the end of the guide after a change of language, a dialog offers to free the memory of the previous one.*
 

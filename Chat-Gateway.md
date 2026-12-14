@@ -192,23 +192,23 @@ If you try to send too fast, you see *"too fast: wait a few seconds before sendi
 - After a send: the line in the box is marked *"sent to /say"* (or the channel), and your character's message appears in chat like any other.
 - In automatic mode: the occasional emote sent by itself, also marked *"sent to"* in the box.
 
-![Illustrative mockup: a line proposed for chat](https://raw.githubusercontent.com/wiki/Finland6738/azeroth-unspoken/images/proposal.png)
+![Illustrative mockup: a line proposed for chat](https://raw.githubusercontent.com/wiki/Finland6738/azeroth-unspoken/images/au-proposal-nebula-en.webp)
 
 *Illustrative mockup, not an in-game screenshot: a line proposed for /say: the channel, then Discard, Another, Edit, To chat and Send.*
 
-![Illustrative mockup: the proposal in the editor](https://raw.githubusercontent.com/wiki/Finland6738/azeroth-unspoken/images/proposal-editor.png)
+![Illustrative mockup: the proposal in the editor](https://raw.githubusercontent.com/wiki/Finland6738/azeroth-unspoken/images/au-proposal-editor-nebula-en.webp)
 
 *Illustrative mockup, not an in-game screenshot: Edit opens the line in an editor before it is sent.*
 
-![Illustrative mockup: a proposal after it was sent](https://raw.githubusercontent.com/wiki/Finland6738/azeroth-unspoken/images/proposal-sent.png)
+![Illustrative mockup: a proposal after it was sent](https://raw.githubusercontent.com/wiki/Finland6738/azeroth-unspoken/images/au-proposal-sent-nebula-en.webp)
 
 *Illustrative mockup, not an in-game screenshot: after Send the label says where the line went.*
 
-![Illustrative mockup: the speak button and its tooltips](https://raw.githubusercontent.com/wiki/Finland6738/azeroth-unspoken/images/speak-button.png)
+![Illustrative mockup: the speak button and its tooltips](https://raw.githubusercontent.com/wiki/Finland6738/azeroth-unspoken/images/au-speak-button-nebula-en.webp)
 
-*Illustrative mockup, not an in-game screenshot: the speak button in private mode, with a proposal waiting, and with the editor option.*
+*Illustrative mockup, not an in-game screenshot: the speak button and its tooltip, in private mode and with a proposal waiting.*
 
-![Illustrative mockup: the confirmation for automatic sending](https://raw.githubusercontent.com/wiki/Finland6738/azeroth-unspoken/images/consent-auto.png)
+![Illustrative mockup: the confirmation for automatic sending](https://raw.githubusercontent.com/wiki/Finland6738/azeroth-unspoken/images/au-consent-nebula-en.webp)
 
 *Illustrative mockup, not an in-game screenshot: automatic sending is turned on only through this dialog; its button waits two seconds.*
 

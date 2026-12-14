@@ -38,9 +38,9 @@ The journal, Relationships, the soul, the settings and Info are parts of **one w
 
 The setup guide, the NPC dialogue and the romance window are windows of their own. The NPC dialogue is the exception to Esc, because Esc also closes the game's own NPC windows (see [[NPC Dialogues|NPC-Dialogues]]).
 
-![Illustrative mockup: the settings panel, unrolled](https://raw.githubusercontent.com/wiki/Finland6738/azeroth-unspoken/images/settings.png)
+![Illustrative mockup: the General page of the settings](https://raw.githubusercontent.com/wiki/Finland6738/azeroth-unspoken/images/au-settings-general-nebula-en.webp)
 
-*Illustrative mockup, not an in-game screenshot. The pictures on this page still show the settings as one long panel, before they became pages of the main window (they are redrawn in step UI-AC5).*
+*Illustrative mockup, not an in-game screenshot. This is the General page, in the main window.*
 
 ## General
 
@@ -124,9 +124,9 @@ See [[Intensity and Prose Depth|Intensity-and-Depth]] for how intensity, style a
 | History | | **History** | Opens the list of the last lines. Also `/au narrator history`. |
 | Position | near the bottom centre | **Move the box back to the middle** | Drag the box to move it. `/au narrator reset` also resets it. The place is saved by the box's bottom-left corner, so a longer line makes the box grow upwards, never down over the action bars. |
 
-![Illustrative mockup: the narrator box with text size 20](https://raw.githubusercontent.com/wiki/Finland6738/azeroth-unspoken/images/narrator-large-font.png)
+![Illustrative mockup: the narrator box and the NPC dialogue with the largest text](https://raw.githubusercontent.com/wiki/Finland6738/azeroth-unspoken/images/au-text-large-nebula-en.webp)
 
-*Illustrative mockup, not an in-game screenshot: with a larger text size the top strip grows with the label.*
+*Illustrative mockup, not an in-game screenshot: with the largest text the buttons, icons and top strip grow with it.*
 
 ### Bard
 
